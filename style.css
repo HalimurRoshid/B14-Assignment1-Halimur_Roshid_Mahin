@@ -98,3 +98,48 @@ nav{
     color: #FFFFFF;
     font-weight: 300;
 }
+.speaker-section{
+    padding: 80px 0;
+}
+.speaker-root > h2{
+    color: #000102;
+    font-size: 56px;
+    line-height: 64px;
+    margin-bottom: 56px;
+    text-align: center;
+}
+.speaker-card-container{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    gap: 32px;
+}
+.speaker-card{
+        border-radius: 12px;
+        border: 1px solid #E5E7EB;
+        
+}
+.speaker-img > img{
+    border-radius: 12px 12px 0 0;
+}
+.speaker-content{
+    border-radius: 0 0 12px 12px;
+    padding: 24px;
+}
+.speaker-cat{
+    color: #2563EB;
+    font-size: 12px;
+    line-height: 18px;
+    font-weight: 600;
+}
+.speaker-name{
+    color: #0D1B2A;
+    font-family: 20px;
+    font-weight: bold;
+    line-height: 27.5px;
+
+}
+.speaker-designation{
+    font-size: 14px;
+    line-height: 21px;
+    color: #575757;
+}
