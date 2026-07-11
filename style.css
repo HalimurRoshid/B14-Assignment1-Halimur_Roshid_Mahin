@@ -20,12 +20,16 @@ img{
     padding: 12px 41px;
     color: #ffffff;
     font-weight: bold;
-    border: none;
+    border: 1px solid #1D4ED8;
     border-radius: 12px;
     cursor: pointer;
 
 }
-
+.common-btn:hover{
+    background-color: #fff;
+    color:#1D4ED8;
+    border: 1px solid #1D4ED8;
+}
 /* Header Navbar Styles */
 header{
         margin: 24px 0;
@@ -278,4 +282,86 @@ text-align: left;
     color: #fff;
     border: 1px solid #fff;
     background-color: #0D1B2A;
+}
+
+/* Venue And Sponsor Section */
+.venue-sponsor-section{
+    margin: 80px 0;
+}
+.venue-sponsor-root{
+    background-color: #575757;
+    padding: 60px;
+    border-radius: 12px
+}
+.venue-section h2{
+    color: white;
+    text-align: center;
+    font-size: 40px;
+}
+.venue-section > p{
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    width: 750px;
+    margin: 30px auto;
+
+    
+}
+
+.venue-card-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px 0;
+}
+.venue-card{
+    flex: 1;
+    text-align: center;
+}
+.venue-card h4{
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+
+
+}
+
+.venue-card p{
+    color: white;
+    font-size: 1rem;
+ 
+}
+.venue-btn{
+    text-align: center;
+    margin-top: 30px;
+}
+.sponsor-section{
+    margin-top: 60px;
+}
+.sponsor-root-container{
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    gap: 20px;
+}
+.sponsor-content h2{
+    color: white;
+    font-size: 18px;    
+}
+.sponsor-logo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;  
+    background-color: #fff;
+    align-items: center;
+    justify-content: center;
+
+}
+.sponsor-logo  a{
+    display: inline-block;
+    text-align: center;
+    width: 30px;
+    height: 30px;
 }
